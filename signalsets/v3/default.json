@@ -34,8 +34,8 @@
   ]},
 { "hdr": "740", "dbg": true, "cmd": {"21": "C0"}, "freq": 5,
   "signals": [
-    {"id": "GENESIS_RPM_740",             "path": "Movement",     "fmt": {"bix": 32,  "len": 16, "max": 16383,                        "div": 4,              "unit": "rpm"               }, "name": "Engine RPM"},
-    {"id": "GENESIS_VSS_740",             "path": "Movement",     "fmt": {"bix": 48,  "len": 8,  "max": 255,                                                 "unit": "kilometersPerHour" }, "name": "Vehicle speed"},
+    {"id": "GENESIS_RPM_740",             "path": "Movement",     "fmt": {"bix": 32,  "len": 16, "max": 16383,                        "div": 4,              "unit": "rpm"               }, "name": "Engine RPM",                          "suggestedMetric": "engineSpeed"},
+    {"id": "GENESIS_VSS_740",             "path": "Movement",     "fmt": {"bix": 48,  "len": 8,  "max": 255,                                                 "unit": "kilometersPerHour" }, "name": "Vehicle speed",                       "suggestedMetric": "speed"},
     {"id": "GENESIS_REL_ACCEL_PEDAL_POS", "path": "Movement",     "fmt": {"bix": 56,  "len": 8,  "max": 100,               "mul": 20, "div": 51,             "unit": "percent"           }, "name": "Relative accelerator pedal position"},
     {"id": "GENESIS_SUP_V",               "path": "Battery",      "fmt": {"bix": 64,  "len": 8,  "max": 25.5,                         "div": 10,             "unit": "volts"             }, "name": "Supply voltage"},
     {"id": "GENESIS_SYSTEM_V",            "path": "Battery",      "fmt": {"bix": 72,  "len": 8,  "max": 25.5,                         "div": 10,             "unit": "volts"             }, "name": "System voltage"},
@@ -216,15 +216,13 @@
     {"id": "GENESIS_TP_FL",         "path": "Tires", "fmt": {"bix": 32,  "len": 8, "max": 51,              "div": 5,             "nullmin": 0,                   "unit": "psi"     }, "name": "Tire pressure front left",          "suggestedMetric": "frontLeftTirePressure"},
     {"id": "GENESIS_TP_FL_PRE21",   "path": "Tires", "fmt": {"bix": 32,  "len": 8, "max": 51,              "div": 5,             "nullmin": 0,   "nullmax": 51,  "unit": "psi"     }, "name": "Tire pressure front left",          "suggestedMetric": "frontLeftTirePressure"},
     {"id": "GENESIS_TT_FL",         "path": "Tires", "fmt": {"bix": 40,  "len": 8, "max": 205, "min": -50,           "add": -50, "nullmin": -50,                 "unit": "celsius" }, "name": "Tire temperature front left",       "suggestedMetric": "frontLeftTireTemperature"},
-    {"id": "GENESIS_TT_FL_PRE21",   "path": "Tires", "fmt": {"bix": 40,  "len": 8, "max": 205, "min": -50,           "add": -50, "nullmin": -50, "nullmax": 205, "unit": "celsius" }, "name": "Tire temperature front left"},
-    {"id": "GENESIS_TT_FL_PRE24",   "path": "Tires", "fmt": {"bix": 40,  "len": 8, "max": 205, "min": -50,           "add": -50, "nullmin": -50, "nullmax": 205, "unit": "celsius" }, "name": "Tire temperature front left",       "suggestedMetric": "frontLeftTireTemperature"},
+    {"id": "GENESIS_TT_FL_PRE21",   "path": "Tires", "fmt": {"bix": 40,  "len": 8, "max": 205, "min": -50,           "add": -50, "nullmin": -50, "nullmax": 205, "unit": "celsius" }, "name": "Tire temperature front left",       "suggestedMetric": "frontLeftTireTemperature"},
     {"id": "GENESIS_TW_FL",         "path": "Tires", "fmt": {"bix": 56,  "len": 8, "max": 1,                                                                     "unit": "noyes"   }, "name": "Tire alert front left"},
     {"id": "GENESIS_FL_INVALID",    "path": "Tires", "fmt": {"bix": 62,  "len": 1, "max": 1,                                                                     "unit": "noyes"   }, "name": "Front left tire reading invalid?"},
     {"id": "GENESIS_TP_FR",         "path": "Tires", "fmt": {"bix": 64,  "len": 8, "max": 51,              "div": 5,             "nullmin": 0,                   "unit": "psi"     }, "name": "Tire pressure front right",         "suggestedMetric": "frontRightTirePressure"},
     {"id": "GENESIS_TP_FR_PRE21",   "path": "Tires", "fmt": {"bix": 64,  "len": 8, "max": 51,              "div": 5,             "nullmin": 0,   "nullmax": 51,  "unit": "psi"     }, "name": "Tire pressure front right",         "suggestedMetric": "frontRightTirePressure"},
     {"id": "GENESIS_TT_FR",         "path": "Tires", "fmt": {"bix": 72,  "len": 8, "max": 205, "min": -50,           "add": -50, "nullmin": -50,                 "unit": "celsius" }, "name": "Tire temperature front right",      "suggestedMetric": "frontRightTireTemperature"},
-    {"id": "GENESIS_TT_FR_PRE21",   "path": "Tires", "fmt": {"bix": 72,  "len": 8, "max": 205, "min": -50,           "add": -50, "nullmin": -50, "nullmax": 205, "unit": "celsius" }, "name": "Tire temperature front right"},
-    {"id": "GENESIS_TT_FR_PRE24",   "path": "Tires", "fmt": {"bix": 72,  "len": 8, "max": 205, "min": -50,           "add": -50, "nullmin": -50, "nullmax": 205, "unit": "celsius" }, "name": "Tire temperature front right",      "suggestedMetric": "frontRightTireTemperature"},
+    {"id": "GENESIS_TT_FR_PRE21",   "path": "Tires", "fmt": {"bix": 72,  "len": 8, "max": 205, "min": -50,           "add": -50, "nullmin": -50, "nullmax": 205, "unit": "celsius" }, "name": "Tire temperature front right",      "suggestedMetric": "frontRightTireTemperature"},
     {"id": "GENESIS_CRUZ_TP_FR",    "path": "Tires", "fmt": {"bix": 72,  "len": 8, "max": 51,              "div": 5,             "nullmin": 0,                   "unit": "psi"     }, "name": "Front right tire pressure",         "suggestedMetric": "frontRightTirePressure"},
     {"id": "GENESIS_CRUZ_TT_FR",    "path": "Tires", "fmt": {"bix": 80,  "len": 8, "max": 205, "min": -50,           "add": -50, "nullmin": -50, "nullmax": 205, "unit": "celsius" }, "name": "Tire temperature front right",      "suggestedMetric": "frontRightTireTemperature"},
     {"id": "GENESIS_TPMS_ALERT_FR", "path": "Tires", "fmt": {"bix": 88,  "len": 8, "max": 1,                                                                     "unit": "noyes"   }, "name": "Tire alert front right"},
@@ -233,8 +231,7 @@
     {"id": "GENESIS_TW_FR",         "path": "Tires", "fmt": {"bix": 96,  "len": 8, "max": 1,                                                                     "unit": "noyes"   }, "name": "Tire alert front right"},
     {"id": "GENESIS_TP_RL_PRE21",   "path": "Tires", "fmt": {"bix": 96,  "len": 8, "max": 51,              "div": 5,             "nullmin": 0,   "nullmax": 51,  "unit": "psi"     }, "name": "Tire pressure rear left",           "suggestedMetric": "rearLeftTirePressure"},
     {"id": "GENESIS_TT_RR",         "path": "Tires", "fmt": {"bix": 104, "len": 8, "max": 205, "min": -50,           "add": -50, "nullmin": -50,                 "unit": "celsius" }, "name": "Tire temperature rear right",       "suggestedMetric": "rearRightTireTemperature"},
-    {"id": "GENESIS_TT_RL_PRE21",   "path": "Tires", "fmt": {"bix": 104, "len": 8, "max": 205, "min": -50,           "add": -50, "nullmin": -50, "nullmax": 205, "unit": "celsius" }, "name": "Tire temperature rear left"},
-    {"id": "GENESIS_TT_RL_PRE24",   "path": "Tires", "fmt": {"bix": 104, "len": 8, "max": 205, "min": -50,           "add": -50, "nullmin": -50, "nullmax": 205, "unit": "celsius" }, "name": "Tire temperature rear left",        "suggestedMetric": "rearLeftTireTemperature"},
+    {"id": "GENESIS_TT_RL_PRE21",   "path": "Tires", "fmt": {"bix": 104, "len": 8, "max": 205, "min": -50,           "add": -50, "nullmin": -50, "nullmax": 205, "unit": "celsius" }, "name": "Tire temperature rear left",        "suggestedMetric": "rearLeftTireTemperature"},
     {"id": "GENESIS_TPMS_TEMP_RR",  "path": "Tires", "fmt": {"bix": 104, "len": 8, "max": 205, "min": -50,           "add": -50, "nullmin": -50, "nullmax": 205, "unit": "celsius" }, "name": "Tire temperature rear right",       "suggestedMetric": "rearRightTireTemperature"},
     {"id": "GENESIS_CRUZ_TP_RL",    "path": "Tires", "fmt": {"bix": 112, "len": 8, "max": 51,              "div": 5,             "nullmin": 0,                   "unit": "psi"     }, "name": "Rear left tire pressure",           "suggestedMetric": "rearLeftTirePressure"},
     {"id": "GENESIS_CRUZ_TT_RL",    "path": "Tires", "fmt": {"bix": 120, "len": 8, "max": 205, "min": -50,           "add": -50, "nullmin": -50, "nullmax": 205, "unit": "celsius" }, "name": "Tire temperature rear left",        "suggestedMetric": "rearLeftTireTemperature"},
@@ -244,8 +241,7 @@
     {"id": "GENESIS_TP_RR_PRE21",   "path": "Tires", "fmt": {"bix": 128, "len": 8, "max": 51,              "div": 5,             "nullmin": 0,   "nullmax": 51,  "unit": "psi"     }, "name": "Tire pressure rear right",          "suggestedMetric": "rearRightTirePressure"},
     {"id": "GENESIS_TT_RL",         "path": "Tires", "fmt": {"bix": 136, "len": 8, "max": 205, "min": -50,           "add": -50, "nullmin": -50,                 "unit": "celsius" }, "name": "Tire temperature rear left",        "suggestedMetric": "rearLeftTireTemperature"},
     {"id": "GENESIS_TW_RL",         "path": "Tires", "fmt": {"bix": 136, "len": 8, "max": 1,                                                                     "unit": "noyes"   }, "name": "Tire alert rear left"},
-    {"id": "GENESIS_TT_RR_PRE21",   "path": "Tires", "fmt": {"bix": 136, "len": 8, "max": 205, "min": -50,           "add": -50, "nullmin": -50, "nullmax": 205, "unit": "celsius" }, "name": "Tire temperature rear right"},
-    {"id": "GENESIS_TT_RR_PRE24",   "path": "Tires", "fmt": {"bix": 136, "len": 8, "max": 205, "min": -50,           "add": -50, "nullmin": -50, "nullmax": 205, "unit": "celsius" }, "name": "Tire temperature rear right",       "suggestedMetric": "rearRightTireTemperature"},
+    {"id": "GENESIS_TT_RR_PRE21",   "path": "Tires", "fmt": {"bix": 136, "len": 8, "max": 205, "min": -50,           "add": -50, "nullmin": -50, "nullmax": 205, "unit": "celsius" }, "name": "Tire temperature rear right",       "suggestedMetric": "rearRightTireTemperature"},
     {"id": "GENESIS_TPMS_TEMP_RL",  "path": "Tires", "fmt": {"bix": 136, "len": 8, "max": 205, "min": -50,           "add": -50, "nullmin": -50, "nullmax": 205, "unit": "celsius" }, "name": "Tire temperature rear left",        "suggestedMetric": "rearLeftTireTemperature"},
     {"id": "GENESIS_CRUZ_TP_RR",    "path": "Tires", "fmt": {"bix": 152, "len": 8, "max": 51,              "div": 5,             "nullmin": 0,                   "unit": "psi"     }, "name": "Rear right tire pressure",          "suggestedMetric": "rearRightTirePressure"},
     {"id": "GENESIS_TPMS_ALERT_RL", "path": "Tires", "fmt": {"bix": 152, "len": 8, "max": 1,                                                                     "unit": "noyes"   }, "name": "Tire alert rear left"},
@@ -336,7 +332,7 @@
   ]},
 { "hdr": "7B3", "rax": "7BB", "dbg": true, "cmd": {"22": "0102"}, "freq": 1,
   "signals": [
-    {"id": "GENESIS_HVAC_COOLANT_T",  "path": "Engine", "fmt": {"bix": 32, "len": 8, "max": 87.5, "min": -40, "div": 2, "add": -40, "unit": "celsius" }, "name": "Coolant temperature"},
+    {"id": "GENESIS_HVAC_COOLANT_T",  "path": "Engine", "fmt": {"bix": 32, "len": 8, "max": 87.5, "min": -40, "div": 2, "add": -40, "unit": "celsius" }, "name": "Coolant temperature",  "suggestedMetric": "engineCoolantTemperature"},
     {"id": "GENESIS_HVAC_INVERTER_T", "path": "Engine", "fmt": {"bix": 96, "len": 8, "max": 87.5, "min": -40, "div": 2, "add": -40, "unit": "celsius" }, "name": "Inverter temperature"}
   ]},
 { "hdr": "7C6", "rax": "7CE", "fcm1": true, "dbg": true, "cmd": {"22": "B002"}, "freq": 1,
@@ -354,7 +350,7 @@
   ]},
 { "hdr": "7D1", "rax": "7D9", "dbg": true, "cmd": {"21": "01"}, "freq": 0.25,
   "signals": [
-    {"id": "GENESIS_VSS_AVG",        "path": "Movement", "fmt": {"bix": 48,  "len": 8,  "max": 255,                                               "unit": "kilometersPerHour" }, "name": "Vehicle speed"},
+    {"id": "GENESIS_VSS_AVG",        "path": "Movement", "fmt": {"bix": 48,  "len": 8,  "max": 255,                                               "unit": "kilometersPerHour" }, "name": "Vehicle speed",                 "suggestedMetric": "speed"},
     {"id": "GENESIS_FL_VSS",         "path": "Movement", "fmt": {"bix": 88,  "len": 8,  "max": 127,    "min": -128,                 "sign": true, "unit": "kilometersPerHour" }, "name": "Front left wheel speed"},
     {"id": "GENESIS_TIRE_FL_VSS_V1", "path": "Movement", "fmt": {"bix": 88,  "len": 8,  "max": 255,                                               "unit": "kilometersPerHour" }, "name": "Front left wheel speed"},
     {"id": "GENESIS_FR_VSS",         "path": "Movement", "fmt": {"bix": 96,  "len": 8,  "max": 127,    "min": -128,                 "sign": true, "unit": "kilometersPerHour" }, "name": "Front right wheel speed"},
@@ -476,7 +472,6 @@
     {"id": "GENESIS_CONTROL_MODULE_VOLTAGE_AFTER_IGNITION", "path": "Battery",  "fmt": {"bix": 48,  "len": 8,  "max": 255,                                                                   "unit": "scalar"  },                   "name": "Control module voltage after ignition, raw count"},
     {"id": "GENESIS_MIS_1",                                 "path": "Engine",   "fmt": {"bix": 56,  "len": 16, "blsb": true,  "max": 65535,                                                                    "unit": "scalar"     },                                                          "name": "Misfire count #1"},
     {"id": "GENESIS_ENGINE_RPM",                            "path": "Movement", "fmt": {"bix": 56,  "len": 16, "blsb": true,  "max": 16383.75,                                   "div": 4,                     "unit": "rpm"        },                                                          "name": "Engine RPM",                            "suggestedMetric": "engineSpeed"},
-    {"id": "GENESIS_ENGINE_RPM_FD",                         "path": "Movement", "fmt": {"bix": 56,  "len": 16, "blsb": true,  "max": 16383.75,                                   "div": 4,                     "unit": "rpm"        },                                                          "name": "Engine RPM"},
     {"id": "GENESIS_MIS_2",                                 "path": "Engine",   "fmt": {"bix": 72,  "len": 16, "blsb": true,  "max": 65535,                                                                    "unit": "scalar"     },                                                          "name": "Misfire count #2"},
     {"id": "GENESIS_COMMANDED_ENGINE_IDLE_RPM",             "path": "Movement", "fmt": {"bix": 72,  "len": 8,  "max": 2550,                    "mul": 10,                                    "unit": "rpm"     },                   "name": "Commanded engine idle RPM"},
     {"id": "GENESIS_MIS_3",                                 "path": "Engine",   "fmt": {"bix": 88,  "len": 16, "blsb": true,  "max": 65535,                                                                    "unit": "scalar"     },                                                          "name": "Misfire count #3"},
@@ -751,22 +746,21 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "21A0"}, "freq": 10,
   "signals": [
-    {"id": "GENESIS_ATF_TEMP", "path": "Transmission", "fmt": {"bix": 16, "len": 8, "max": 255, "mul": 9, "div": 5, "add": -40, "unit": "fahrenheit" }, "name": "Transmission fluid temperature"}
+    {"id": "GENESIS_ATF_TEMP", "path": "Transmission", "fmt": {"bix": 16, "len": 8, "max": 255, "mul": 9, "div": 5, "add": -40, "unit": "fahrenheit" }, "name": "Transmission fluid temperature", "suggestedMetric": "transmissionFluidTemperature"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "E001"}, "freq": 2,
   "signals": [
     {"id": "GENESIS_BATTERY_V",                   "path": "Battery", "fmt": {"bix": 32,  "len": 8, "max": 17.37,                "mul": 17.37, "div": 255,                                              "unit": "volts"   }, "name": "Battery voltage"},
-    {"id": "GENESIS_BATTERY_V_26",                "path": "Battery", "fmt": {"bix": 32,  "len": 8, "max": 17.37,                "mul": 17.37, "div": 255,                "nullmin": 0,                 "unit": "volts"   }, "name": "Battery voltage"},
+    {"id": "GENESIS_BATTERY_V_26",                "path": "Battery", "fmt": {"bix": 32,  "len": 8, "max": 17.37,                "mul": 17.37, "div": 255,                "nullmin": 0,                 "unit": "volts"   }, "name": "Battery voltage",                "suggestedMetric": "starterBatteryVoltage"},
     {"id": "GENESIS_BATTERY_V_AFTER_IGNITION",    "path": "Battery", "fmt": {"bix": 40,  "len": 8, "max": 17.37,                "mul": 17.37, "div": 255,                                              "unit": "volts"   }, "name": "Battery voltage after ignition"},
     {"id": "GENESIS_BATTERY_V_AFTER_IGNITION_26", "path": "Battery", "fmt": {"bix": 40,  "len": 8, "max": 17.37,                "mul": 17.37, "div": 255,                "nullmin": 0,                 "unit": "volts"   }, "name": "Battery voltage after ignition"},
     {"id": "GENESIS_BATTERY_SOC",                 "path": "Battery", "fmt": {"bix": 48,  "len": 8, "max": 255,                                                                         "nullmax": 255, "unit": "percent" }, "name": "12V battery state of charge"},
     {"id": "GENESIS_IAT",                         "path": "Engine",  "fmt": {"bix": 264, "len": 8, "max": 143,                                "div": 1.3333, "add": -48,                               "unit": "celsius" }, "name": "Intake air temperature",         "suggestedMetric": "intakeAirTemperature"},
     {"id": "GENESIS_EIT",                         "path": "Engine",  "fmt": {"bix": 264, "len": 8, "max": 143,      "min": -48, "mul": 3,     "div": 4,      "add": -48,                               "unit": "celsius" }, "name": "Intake air temperature",         "suggestedMetric": "intakeAirTemperature"},
     {"id": "GENESIS_INTAKE_TEMP",                 "path": "Engine",  "fmt": {"bix": 264, "len": 8, "max": 143.2547,                           "div": 1.3333, "add": -48,                               "unit": "celsius" }, "name": "Intake air temperature",         "suggestedMetric": "intakeAirTemperature"},
-    {"id": "GENESIS_EOT",                         "path": "Engine",  "fmt": {"bix": 272, "len": 8, "max": 143,                                "div": 1.3333, "add": -48,                               "unit": "celsius" }, "name": "Engine oil temperature"},
+    {"id": "GENESIS_EOT",                         "path": "Engine",  "fmt": {"bix": 272, "len": 8, "max": 143,                                "div": 1.3333, "add": -48,                               "unit": "celsius" }, "name": "Engine oil temperature",         "suggestedMetric": "engineOilTemperature"},
     {"id": "GENESIS_OIL_TEMP",                    "path": "Engine",  "fmt": {"bix": 272, "len": 8, "max": 143.2547,                           "div": 1.3333, "add": -48,                               "unit": "celsius" }, "name": "Engine oil temperature"},
-    {"id": "GENESIS_EOT_7E0",                     "path": "Engine",  "fmt": {"bix": 272, "len": 8, "max": 143,      "min": -48, "mul": 3,     "div": 4,      "add": -48,                               "unit": "celsius" }, "name": "Engine oil temperature"},
-    {"id": "GENESIS_EOT_26",                      "path": "Engine",  "fmt": {"bix": 272, "len": 8, "max": 143,      "min": -48, "mul": 3,     "div": 4,      "add": -48,                               "unit": "celsius" }, "name": "Engine oil temperature",         "suggestedMetric": "engineOilTemperature"}
+    {"id": "GENESIS_EOT_7E0",                     "path": "Engine",  "fmt": {"bix": 272, "len": 8, "max": 143,      "min": -48, "mul": 3,     "div": 4,      "add": -48,                               "unit": "celsius" }, "name": "Engine oil temperature",         "suggestedMetric": "engineOilTemperature"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "E002"}, "freq": 5,
   "signals": [
@@ -813,7 +807,7 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "E007"}, "freq": 30,
   "signals": [
-    {"id": "GENESIS_FLI_INPUT",         "path": "Fuel",   "fmt": {"bix": 112, "len": 16, "blsb": true, "max": 6553,           "div": 10,    "unit": "liters" }, "name": "Fuel level input"},
+    {"id": "GENESIS_FLI_INPUT",         "path": "Fuel",   "fmt": {"bix": 112, "len": 16, "blsb": true, "max": 6553,           "div": 10,    "unit": "liters" }, "name": "Fuel level input",             "suggestedMetric": "fuelTankLevel"},
     {"id": "GENESIS_INJ_CORR_FACTOR_1", "path": "Engine", "fmt": {"bix": 208, "len": 16, "blsb": true, "max": 2,    "mul": 2, "div": 65535, "unit": "scalar" }, "name": "Injector correction factor 1"},
     {"id": "GENESIS_INJ_CORR_FACTOR_2", "path": "Engine", "fmt": {"bix": 224, "len": 16, "blsb": true, "max": 2,    "mul": 2, "div": 65535, "unit": "scalar" }, "name": "Injector correction factor 2"},
     {"id": "GENESIS_INJ_CORR_FACTOR_3", "path": "Engine", "fmt": {"bix": 240, "len": 16, "blsb": true, "max": 2,    "mul": 2, "div": 65535, "unit": "scalar" }, "name": "Injector correction factor 3"},
@@ -868,8 +862,8 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "E011"}, "freq": 5,
   "signals": [
-    {"id": "GENESIS_CALC_OIL_T",      "path": "Engine", "fmt": {"bix": 304, "len": 8, "max": 215, "min": -40, "add": -40,                 "unit": "celsius" }, "name": "Calculated oil temperature"},
-    {"id": "GENESIS_CRUZ_CALC_OIL_T", "path": "Engine", "fmt": {"bix": 304, "len": 8, "max": 215, "min": -40, "add": -40, "nullmin": -40, "unit": "celsius" }, "name": "Calculated oil temperature"}
+    {"id": "GENESIS_CALC_OIL_T",      "path": "Engine", "fmt": {"bix": 304, "len": 8, "max": 215, "min": -40, "add": -40,                 "unit": "celsius" }, "name": "Calculated oil temperature", "suggestedMetric": "engineOilTemperature"},
+    {"id": "GENESIS_CRUZ_CALC_OIL_T", "path": "Engine", "fmt": {"bix": 304, "len": 8, "max": 215, "min": -40, "add": -40, "nullmin": -40, "unit": "celsius" }, "name": "Calculated oil temperature", "suggestedMetric": "engineOilTemperature"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "E013"}, "freq": 0.25,
   "signals": [
@@ -972,7 +966,7 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "fcm1": true, "dbg": true, "cmd": {"22": "E0F1"}, "freq": 1,
   "signals": [
-    {"id": "GENESIS_EOT_7E0_2",           "path": "Engine", "fmt": {"bix": 144, "len": 8, "max": 143,  "min": -48,  "mul": 3,       "div": 4,     "add": -48,  "unit": "celsius" }, "name": "Engine oil temperature"},
+    {"id": "GENESIS_EOT_7E0_2",           "path": "Engine", "fmt": {"bix": 144, "len": 8, "max": 143,  "min": -48,  "mul": 3,       "div": 4,     "add": -48,  "unit": "celsius" }, "name": "Engine oil temperature",                          "suggestedMetric": "engineOilTemperature"},
     {"id": "GENESIS_EXH_GAS_VOLUME_FLOW", "path": "Engine", "fmt": {"bix": 240, "len": 8, "max": 2000,              "mul": 78449,   "div": 10000,              "unit": "unknown" }, "name": "Exhaust gas volume flow"},
     {"id": "GENESIS_DPF_DIFF_P_V2",       "path": "Engine", "fmt": {"bix": 248, "len": 8, "max": 1000, "min": -100, "mul": 431.373, "div": 100,   "add": -100, "unit": "unknown" }, "name": "Diesel particulate filter differential pressure"},
     {"id": "GENESIS_7E0_E0F1_B31_RAW",    "path": "Engine", "fmt": {"bix": 248, "len": 8, "max": 255,                                                          "unit": "scalar"  }, "name": "Engine read E0F1, byte 31, raw"}
@@ -998,9 +992,9 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "ED02"}, "freq": 5,
   "signals": [
-    {"id": "GENESIS_EOT_V2",             "path": "Engine", "fmt": {"bix": 184, "len": 8, "max": 251, "min": -4,                               "add": -4,  "unit": "celsius"     }, "name": "Engine oil temperature"},
-    {"id": "GENESIS_EOT_7E0_V2",         "path": "Engine", "fmt": {"bix": 184, "len": 8, "max": 215, "min": -40,                              "add": -40, "unit": "celsius"     }, "name": "Engine oil temperature"},
-    {"id": "GENESIS_EOT_V2",             "path": "Engine", "fmt": {"bix": 184, "len": 8, "max": 215, "min": -40,                              "add": -4,  "unit": "celsius"     }, "name": "Engine oil temperature"},
+    {"id": "GENESIS_EOT_V2",             "path": "Engine", "fmt": {"bix": 184, "len": 8, "max": 251, "min": -4,                               "add": -4,  "unit": "celsius"     }, "name": "Engine oil temperature",                "suggestedMetric": "engineOilTemperature"},
+    {"id": "GENESIS_EOT_7E0_V2",         "path": "Engine", "fmt": {"bix": 184, "len": 8, "max": 215, "min": -40,                              "add": -40, "unit": "celsius"     }, "name": "Engine oil temperature",                "suggestedMetric": "engineOilTemperature"},
+    {"id": "GENESIS_EOT_V2",             "path": "Engine", "fmt": {"bix": 184, "len": 8, "max": 215, "min": -40,                              "add": -4,  "unit": "celsius"     }, "name": "Engine oil temperature",                "suggestedMetric": "engineOilTemperature"},
     {"id": "GENESIS_ENG_OIL_LEVEL_LAST", "path": "Engine", "fmt": {"bix": 192, "len": 8, "max": 127,             "mul": 42969, "div": 100000, "add": 18,  "unit": "millimeters" }, "name": "Engine oil level - last average value"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "ED03"}, "freq": 30,
@@ -1021,7 +1015,7 @@
     {"id": "GENESIS_DPF_ODO_LAST_REGEN",     "path": "Trips",  "fmt": {"bix": 328, "len": 32, "max": 4294967,                    "div": 1000,               "unit": "kilometers" }, "name": "Diesel particulate filter odometer at last regeneration"},
     {"id": "GENESIS_DPF_DIST_SINCE_REGEN",   "path": "Trips",  "fmt": {"bix": 360, "len": 32, "max": 4294967,                    "div": 1000,               "unit": "kilometers" }, "name": "Diesel particulate filter distance since last regeneration"},
     {"id": "GENESIS_DIST_SINCE_DPF_REGEN",   "path": "Trips",  "fmt": {"bix": 360, "len": 32, "max": 50000,                      "div": 1000,               "unit": "kilometers" }, "name": "Distance since last DPF regeneration"},
-    {"id": "GENESIS_ODO_7E0",                "path": "Trips",  "fmt": {"bix": 392, "len": 32, "max": 4294967,                    "div": 1000,               "unit": "kilometers" }, "name": "Odometer"},
+    {"id": "GENESIS_ODO_7E0",                "path": "Trips",  "fmt": {"bix": 392, "len": 32, "max": 4294967,                    "div": 1000,               "unit": "kilometers" }, "name": "Odometer",                                                               "suggestedMetric": "odometer"},
     {"id": "GENESIS_DPF_REGEN_SUCCESS_ST",   "path": "Engine", "fmt": {"bix": 407, "len": 1,  "max": 1,                                                     "unit": "offon"      }, "name": "Diesel particulate filter regen success state"},
     {"id": "GENESIS_SUCCESSFUL_REGEN_ST",    "path": "Engine", "fmt": {"bix": 424, "len": 8,  "max": 1,                                                     "unit": "scalar"     }, "name": "Successful regeneration state"},
     {"id": "GENESIS_DPF_REGEN_ST",           "path": "Engine", "fmt": {"bix": 431, "len": 1,  "max": 1,                                                     "unit": "offon"      }, "name": "Diesel particulate filter regeneration state"},
@@ -1045,8 +1039,7 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "ED07"}, "freq": 5,
   "signals": [
-    {"id": "GENESIS_EOT_7E0_V3",  "path": "Engine", "fmt": {"bix": 152, "len": 8, "max": 149.9965, "min": -50, "mul": 0.7843, "add": -50, "unit": "celsius" }, "name": "Engine oil temperature"},
-    {"id": "GENESIS_EOT_7E0_7E0", "path": "Engine", "fmt": {"bix": 152, "len": 8, "max": 149.9965, "min": -50, "mul": 0.7843, "add": -50, "unit": "celsius" }, "name": "Engine oil temperature", "suggestedMetric": "engineOilTemperature"}
+    {"id": "GENESIS_EOT_7E0_V3", "path": "Engine", "fmt": {"bix": 152, "len": 8, "max": 149.9965, "min": -50, "mul": 0.7843, "add": -50, "unit": "celsius" }, "name": "Engine oil temperature", "suggestedMetric": "engineOilTemperature"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "ED08"}, "freq": 5,
   "signals": [
@@ -1098,7 +1091,6 @@
 { "hdr": "7E1", "rax": "7E9", "dbg": true, "cmd": {"21": "A0"}, "freq": 0.25,
   "signals": [
     {"id": "GENESIS_ENGINE_RPM_TCM",        "path": "Engine",       "fmt": {"bix": 32,  "len": 16, "max": 16383.75,                          "div": 4,                "unit": "rpm"               }, "name": "Engine RPM",                               "suggestedMetric": "engineSpeed"},
-    {"id": "GENESIS_ENGINE_RPM_TCM_PRE11",  "path": "Engine",       "fmt": {"bix": 32,  "len": 16, "max": 16383.75,                          "div": 4,                "unit": "rpm"               }, "name": "Engine RPM"},
     {"id": "GENESIS_VSS_V3",                "path": "Movement",     "fmt": {"bix": 48,  "len": 8,  "max": 255,                                                        "unit": "kilometersPerHour" }, "name": "Vehicle speed",                            "suggestedMetric": "speed"},
     {"id": "GENESIS_APP_REL_TCM_PRE11",     "path": "Control",      "fmt": {"bix": 56,  "len": 8,  "max": 100,                   "mul": 100, "div": 255,              "unit": "percent"           }, "name": "Relative accelerator pedal position"},
     {"id": "GENESIS_APP_REL_TCM",           "path": "Control",      "fmt": {"bix": 64,  "len": 8,  "max": 100,                   "mul": 100, "div": 255,              "unit": "percent"           }, "name": "Relative accelerator pedal position"},
@@ -1106,8 +1098,7 @@
     {"id": "GENESIS_TURBINE_SPEED",         "path": "Engine",       "fmt": {"bix": 72,  "len": 16, "max": 16383.75,                          "div": 4,                "unit": "rpm"               }, "name": "Turbine speed"},
     {"id": "GENESIS_OUTPUT_SPEED_PRE11",    "path": "Engine",       "fmt": {"bix": 80,  "len": 16, "max": 16383.75,                          "div": 4,                "unit": "rpm"               }, "name": "Output speed"},
     {"id": "GENESIS_OUTPUT_SPEED",          "path": "Engine",       "fmt": {"bix": 88,  "len": 16, "max": 16383.75,                          "div": 4,                "unit": "rpm"               }, "name": "Output speed"},
-    {"id": "GENESIS_ATF_T",                 "path": "Transmission", "fmt": {"bix": 104, "len": 8,  "max": 215,      "min": -40,                          "add": -40,  "unit": "celsius"           }, "name": "Automatic transmission fluid temperature"},
-    {"id": "GENESIS_ATF_T_PRE11",           "path": "Engine",       "fmt": {"bix": 104, "len": 8,  "max": 215,      "min": -40,                          "add": -40,  "unit": "celsius"           }, "name": "Automatic transmission fluid temperature", "suggestedMetric": "transmissionFluidTemperature"},
+    {"id": "GENESIS_ATF_T",                 "path": "Transmission", "fmt": {"bix": 104, "len": 8,  "max": 215,      "min": -40,                          "add": -40,  "unit": "celsius"           }, "name": "Automatic transmission fluid temperature", "suggestedMetric": "transmissionFluidTemperature"},
     {"id": "GENESIS_TORQUE_CONVERTER_SLIP", "path": "Engine",       "fmt": {"bix": 128, "len": 16, "max": 15871.75, "min": -512,             "div": 4,   "add": -512, "unit": "rpm"               }, "name": "Torque converter slip"},
     {"id": "GENESIS_CURRENT_GEAR",          "path": "Transmission", "fmt": {"bix": 168, "len": 8,  "max": 255,                                                        "unit": "scalar"            }, "name": "Current gear",                             "suggestedMetric": "gear"},
     {"id": "GENESIS_COMMANDED_GEAR",        "path": "Transmission", "fmt": {"bix": 176, "len": 8,  "max": 255,                                                        "unit": "scalar"            }, "name": "Commanded gear"},
@@ -1140,8 +1131,7 @@
   ]},
 { "hdr": "7E1", "rax": "7E9", "dbg": true, "cmd": {"22": "01A0"}, "freq": 0.25,
   "signals": [
-    {"id": "GENESIS_RPM_7E1",                   "path": "Movement",     "fmt": {"bix": 32,  "len": 16, "max": 16383.75,                           "div": 4,                                               "unit": "rpm"               }, "name": "Engine RPM"},
-    {"id": "GENESIS_RPM",                       "path": "Movement",     "fmt": {"bix": 32,  "len": 16, "max": 16383.75,                           "div": 4,                                               "unit": "rpm"               }, "name": "Engine RPM",                               "suggestedMetric": "engineSpeed"},
+    {"id": "GENESIS_RPM_7E1",                   "path": "Movement",     "fmt": {"bix": 32,  "len": 16, "max": 16383.75,                           "div": 4,                                               "unit": "rpm"               }, "name": "Engine RPM",                               "suggestedMetric": "engineSpeed"},
     {"id": "GENESIS_VSS_7E1",                   "path": "Movement",     "fmt": {"bix": 48,  "len": 8,  "max": 255,                                                                                        "unit": "kilometersPerHour" }, "name": "Vehicle speed",                            "suggestedMetric": "speed"},
     {"id": "GENESIS_REL_APP",                   "path": "Movement",     "fmt": {"bix": 64,  "len": 8,  "max": 100,                    "mul": 100, "div": 255,                                             "unit": "percent"           }, "name": "Relative accelerator pedal position"},
     {"id": "GENESIS_TURBINE_SPEED_V2",          "path": "Movement",     "fmt": {"bix": 72,  "len": 16, "max": 16383.75,                           "div": 4,                                               "unit": "rpm"               }, "name": "Turbine speed"},
@@ -1190,8 +1180,8 @@
   "signals": [
     {"id": "GENESIS_DUAL_CLU_TRANS_ODD",       "path": "Transmission", "fmt": {"bix": 32,  "len": 8,  "max": 255,                                                     "unit": "scalar"  }, "name": "Dual-clutch transmission odd shaft, gear engaged"},
     {"id": "GENESIS_DUAL_CLU_TRANS_EVEN",      "path": "Transmission", "fmt": {"bix": 40,  "len": 8,  "max": 255,                                                     "unit": "scalar"  }, "name": "Dual-clutch transmission even shaft, gear engaged"},
-    {"id": "GENESIS_DUAL_CLU_ATF_T_1",         "path": "Engine",       "fmt": {"bix": 48,  "len": 8,  "max": 215, "min": -40,                             "add": -40, "unit": "celsius" }, "name": "Dual-clutch transmission fluid temperature 1"},
-    {"id": "GENESIS_DUAL_CLU_ATF_T_2",         "path": "Engine",       "fmt": {"bix": 56,  "len": 8,  "max": 215, "min": -40,                             "add": -40, "unit": "celsius" }, "name": "Dual-clutch transmission fluid temperature 2"},
+    {"id": "GENESIS_DUAL_CLU_ATF_T_1",         "path": "Engine",       "fmt": {"bix": 48,  "len": 8,  "max": 215, "min": -40,                             "add": -40, "unit": "celsius" }, "name": "Dual-clutch transmission fluid temperature 1",         "suggestedMetric": "transmissionFluidTemperature"},
+    {"id": "GENESIS_DUAL_CLU_ATF_T_2",         "path": "Engine",       "fmt": {"bix": 56,  "len": 8,  "max": 215, "min": -40,                             "add": -40, "unit": "celsius" }, "name": "Dual-clutch transmission fluid temperature 2",         "suggestedMetric": "transmissionFluidTemperature"},
     {"id": "GENESIS_DUAL_CLU_TRANS_CLU_1_P",   "path": "Engine",       "fmt": {"bix": 192, "len": 16, "max": 127,             "mul": 19.53, "div": 10000,             "unit": "bars"    }, "name": "Dual-clutch transmission clutch 1, pressure sensor a"},
     {"id": "GENESIS_DUAL_CLU_TRANS_CLU_2_P_B", "path": "Engine",       "fmt": {"bix": 208, "len": 16, "max": 127,             "mul": 19.53, "div": 10000,             "unit": "bars"    }, "name": "Dual-clutch transmission clutch 2, pressure sensor b"},
     {"id": "GENESIS_DUAL_CLU_TRANS_LINE_P_C",  "path": "Engine",       "fmt": {"bix": 224, "len": 16, "max": 127,             "mul": 19.53, "div": 10000,             "unit": "bars"    }, "name": "Dual-clutch transmission line pressure, sensor c"}
@@ -1224,9 +1214,9 @@
 { "hdr": "7E2", "rax": "7EA", "dbg": true, "cmd": {"22": "E004"}, "freq": 1,
   "signals": [
     {"id": "GENESIS_ACCELERATOR_PEDAL_POSITION", "path": "Control",  "fmt": {"bix": 64,  "len": 16, "blsb": true, "max": 100,                             "div": 512,                                                 "unit": "percent"           },                             "name": "Accelerator pedal position"},
-    {"id": "GENESIS_VSS_HD",                     "path": "Movement", "fmt": {"bix": 80,  "len": 16, "blsb": true, "max": 511, "min": -512, "mul": 156.25, "div": 10000, "sign": true,                                 "unit": "kilometersPerHour" },                             "name": "Vehicle speed, high resolution", "suggestedMetric": "speed"},
-    {"id": "GENESIS_12V_V",                      "path": "Battery",  "fmt": {"bix": 96,  "len": 16, "blsb": true, "max": 32,               "mul": 4.883,  "div": 10000,               "nullmin": 0,                   "unit": "volts"             },                             "name": "Auxiliary battery voltage",      "suggestedMetric": "starterBatteryVoltage"},
-    {"id": "GENESIS_VPWR_V3",                    "path": "Battery",  "fmt": {"bix": 152, "len": 8,  "max": 25.5,                           "div": 10,                                               "unit": "volts"   },                          "name": "12V battery voltage"},
+    {"id": "GENESIS_VSS_HD",                     "path": "Movement", "fmt": {"bix": 80,  "len": 16, "blsb": true, "max": 511, "min": -512, "mul": 156.25, "div": 10000, "sign": true,                                 "unit": "kilometersPerHour" },                             "name": "Vehicle speed, high resolution",   "suggestedMetric": "speed"},
+    {"id": "GENESIS_12V_V",                      "path": "Battery",  "fmt": {"bix": 96,  "len": 16, "blsb": true, "max": 32,               "mul": 4.883,  "div": 10000,               "nullmin": 0,                   "unit": "volts"             },                             "name": "Auxiliary battery voltage",        "suggestedMetric": "starterBatteryVoltage"},
+    {"id": "GENESIS_VPWR_V3",                    "path": "Battery",  "fmt": {"bix": 152, "len": 8,  "max": 25.5,                           "div": 10,                                               "unit": "volts"   },                          "name": "12V battery voltage", "suggestedMetric": "starterBatteryVoltage"},
     {"id": "GENESIS_VPWR_7E2",                   "path": "Battery",  "fmt": {"bix": 152, "len": 8,  "max": 100,                                                                                     "unit": "percent" },                          "name": "12V battery charge"}
   ]},
 { "hdr": "7E2", "rax": "7EA", "dbg": true, "cmd": {"22": "E005"}, "freq": 1,
@@ -1618,7 +1608,7 @@
     {"id": "GENESIS_INVRT_CV",                     "path": "Battery",  "fmt": {"bix": 408, "len": 16, "max": 65535,                                                                                             "unit": "volts"         }, "name": "Inverter capacitor voltage"},
     {"id": "GENESIS_INVRT_CV_SG1",                 "path": "Battery",  "fmt": {"bix": 408, "len": 16, "max": 65535,                                                                           "nullmax": 65535, "unit": "volts"         }, "name": "Inverter capacitor voltage"},
     {"id": "GENESIS_DRIVE_MOTOR_SPEED_1",          "path": "Movement", "fmt": {"bix": 424, "len": 16, "max": 32767,       "min": -32768,                          "sign": true,                                 "unit": "rpm"           }, "name": "Drive motor speed 1"},
-    {"id": "GENESIS_RPM_V2",                       "path": "Engine",   "fmt": {"bix": 424, "len": 16, "max": 65535,                                                                                             "unit": "rpm"           }, "name": "Drive motor speed"},
+    {"id": "GENESIS_RPM",                          "path": "Engine",   "fmt": {"bix": 424, "len": 16, "max": 65535,                                                                                             "unit": "rpm"           }, "name": "Drive motor speed"},
     {"id": "GENESIS_DRIVE_MOTOR_SPEED_2",          "path": "Movement", "fmt": {"bix": 440, "len": 16, "max": 32767,       "min": -32768,                          "sign": true,                                 "unit": "rpm"           }, "name": "Drive motor speed 2"},
     {"id": "GENESIS_ISOLATION_RESISTANCE",         "path": "Battery",  "fmt": {"bix": 456, "len": 16, "max": 3000,                                                                                              "unit": "kiloohms"      }, "name": "Isolation resistance"},
     {"id": "GENESIS_ISO_R",                        "path": "Battery",  "fmt": {"bix": 456, "len": 16, "max": 65535,                                                                                             "unit": "kiloohms"      }, "name": "Isolation resistance"}
@@ -2101,8 +2091,7 @@
   ]},
 { "hdr": "7E5", "dbg": true, "cmd": {"21": "C0"}, "freq": 0.25,
   "signals": [
-    {"id": "GENESIS_RPM_7E5",                 "path": "Engine",   "fmt": {"bix": 32,  "len": 16, "max": 16383.75,                         "div": 4,               "unit": "rpm"               }, "name": "Engine RPM"},
-    {"id": "GENESIS_RPM_V3",                  "path": "Engine",   "fmt": {"bix": 32,  "len": 16, "max": 16383.75,                         "div": 4,               "unit": "rpm"               }, "name": "Engine RPM",                          "suggestedMetric": "engineSpeed"},
+    {"id": "GENESIS_RPM_7E5",                 "path": "Engine",   "fmt": {"bix": 32,  "len": 16, "max": 16383.75,                         "div": 4,               "unit": "rpm"               }, "name": "Engine RPM",                          "suggestedMetric": "engineSpeed"},
     {"id": "GENESIS_VSS_AWD",                 "path": "Movement", "fmt": {"bix": 48,  "len": 8,  "max": 255,                                                      "unit": "kilometersPerHour" }, "name": "Vehicle speed",                       "suggestedMetric": "speed"},
     {"id": "GENESIS_APP_REL_AWD",             "path": "Control",  "fmt": {"bix": 56,  "len": 8,  "max": 100,                  "mul": 100, "div": 255,             "unit": "percent"           }, "name": "Relative accelerator pedal position"},
     {"id": "GENESIS_SUPPLY_VOLTAGE",          "path": "Battery",  "fmt": {"bix": 64,  "len": 8,  "max": 25.5,                             "div": 10,              "unit": "volts"             }, "name": "Supply voltage"},
